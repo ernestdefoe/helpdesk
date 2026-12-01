@@ -9,7 +9,7 @@
 
 namespace ErnestDefoe\HelpDesk;
 
-use Ernestdefoe\Wardrobe\ThemeRegistry;
+use ErnestDefoe\Wardrobe\ThemeRegistry;
 use Flarum\Http\RequestUtil;
 use Psr\Http\Message\ServerRequestInterface;
 use Psr\Log\LoggerInterface;
