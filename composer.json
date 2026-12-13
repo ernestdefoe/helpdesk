@@ -27,7 +27,7 @@
     },
     "suggest": {
         "flarum/tags": "Topic cards, the topic tree and the breadcrumb on a question.",
-        "ernestdefoe/answers": "Answered, Open and Unanswered states, answer counts and the accepted answer near the top.",
+        "ernestdefoe/answers": "Solved, Answered and Unanswered states, answer counts and the accepted answer near the top.",
         "fof/best-answer": "Best answers count as answered when Answers is not installed.",
         "ernestdefoe/knowledge-base": "Related articles beside each question, and the guide count in the search hero.",
         "fof/discussion-views": "View counts on a question.",
