@@ -31,8 +31,8 @@
       flex: 1 1 auto;
       min-width: 0;
       max-width: none;
-      margin-left: 0;
-      margin-right: 0;
+      margin-inline-start: 0;
+      margin-inline-end: 0;
     }
 
     .Page-sidebar {
@@ -69,7 +69,7 @@
 html:not(#hd) .DiscussionPage .DiscussionHero.Hero {
   background: transparent;
   color: var(--hd-ink);
-  text-align: left;
+  text-align: start;
   padding: 28px 0 0;
   margin: 0;
   border: 0;
@@ -80,13 +80,13 @@ html:not(#hd) .DiscussionPage .DiscussionHero.Hero {
 // under every theme and would otherwise win.
 @media @tablet-up {
   html:not(#hd) .DiscussionPage .DiscussionHero .container {
-    padding-right: calc(15px + var(--sidebar-width) + var(--gap));
+    padding-inline-end: calc(15px + var(--sidebar-width) + var(--gap));
   }
 }
 
 @media (min-width: 1200px) {
   html:not(#hd) .DiscussionPage .DiscussionHero .container {
-    padding-left: calc(15px + @hd-tree + @hd-gap);
+    padding-inline-start: calc(15px + @hd-tree + @hd-gap);
   }
 }
 

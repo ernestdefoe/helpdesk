@@ -11,7 +11,7 @@
 
   .HelpDeskHero.Hero {
     padding: 18px 0 22px;
-    text-align: left;
+    text-align: start;
 
     .container {
       padding: 0 16px;
@@ -30,7 +30,8 @@
 
   .HelpDeskHero-search {
     height: 52px;
-    padding: 0 8px 0 2px;
+    padding-block: 0;
+    padding-inline: 2px 8px;
   }
 
   html:not(#hd) .HelpDeskHero-search .Search-input.Button {
@@ -95,8 +96,8 @@
 
   // Core bleeds the list to the screen edge on phones; the card keeps its gutter.
   html:not(#hd) .IndexPage .DiscussionList {
-    margin-left: 0;
-    margin-right: 0;
+    margin-inline-start: 0;
+    margin-inline-end: 0;
   }
 
   .DiscussionListItem-content {
@@ -135,7 +136,7 @@
     font-size: 12px;
 
     .item-helpdeskWhen {
-      margin-left: 0;
+      margin-inline-start: 0;
     }
   }
 

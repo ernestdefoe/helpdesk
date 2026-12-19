@@ -29,11 +29,12 @@
   display: block;
   width: 100%;
   min-height: 34px;
-  padding: 6px 0 6px 12px;
+  padding-block: 6px;
+  padding-inline: 12px 0;
   border: 0;
-  border-left: 2px solid var(--hd-line);
+  border-inline-start: 2px solid var(--hd-line);
   background: none;
-  text-align: left;
+  text-align: start;
   font-size: 14px;
   color: var(--hd-muted);
   cursor: pointer;
@@ -41,7 +42,7 @@
   &:hover,
   &:focus-visible {
     color: var(--hd-accent-ink);
-    border-left-color: var(--hd-accent);
+    border-inline-start-color: var(--hd-accent);
   }
 }
 
@@ -167,13 +168,13 @@ html:not(#hd) .HelpDeskTree-link {
 }
 
 .HelpDeskTree-heading {
-  margin-left: 10px;
+  margin-inline-start: 10px;
 }
 
 .HelpDeskTree-children {
-  margin-left: 12px !important;
-  padding-left: 6px !important;
-  border-left: 1px solid var(--hd-line);
+  margin-inline-start: 12px !important;
+  padding-inline-start: 6px !important;
+  border-inline-start: 1px solid var(--hd-line);
 }
 
 .HelpDeskTree-ask {
